@@ -1,5 +1,7 @@
 # docker-go
 
+## Overview
+
 Run the Go toolchain in a container based on the official Go image.
 
 ## Image
@@ -27,6 +29,6 @@ docker run --rm -v "$PWD:/work" -w /work \
 ## Tags and updates
 
 - `latest` follows the official `golang:latest` image.
-- Tags such as `1.27` follow the latest patch release in each of the two newest stable Go series. Older series fall out of scheduled rebuilds.
+- Numbered tags (currently `1.27` and `1.26`) follow the latest patch in the two newest stable series listed by Docker Official Images.
 
-Scheduled builds run every Sunday at 00:00 JST.
+Scheduled builds run every Sunday at 00:00 JST. When a new stable series appears, it enters the weekly build and the oldest series drops out. Previously published tags remain available.
