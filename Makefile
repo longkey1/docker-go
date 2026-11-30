@@ -1,7 +1,7 @@
 .DEFAULT_GOAL := help
 
 repo := golang
-tags := latest 1.26 1.25 1.24
+tags := latest 1.27 1.26
 
 define build_git_branch
 	git checkout master
