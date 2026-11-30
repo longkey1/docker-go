@@ -9,4 +9,4 @@ The workflow rebuilds and publishes these tags to `ghcr.io/longkey1/go` every Su
 
 ---
 
-auto updated: 2026-11-30T09:12:48+09:00
+auto updated: 2026-11-30T09:14:17+09:00
